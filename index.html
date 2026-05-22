@@ -58,6 +58,7 @@
 
   /* Mobile responsive */
   @media (max-width: 768px) {
+    .faq-sticky { position: static !important; }
     .mobile-stack { grid-template-columns: 1fr !important; gap: 32px !important; }
     .mobile-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     .mobile-hide { display: none !important; }
@@ -65,7 +66,7 @@
     section[style*="padding"] { padding-top: 64px !important; padding-bottom: 64px !important; }
     .headless-card { flex-direction: column !important; }
     .heartbeat-callout { padding: 24px 20px !important; }
-    .hero-slack-outer { min-height: 360px; }
+    .hero-slack-outer { min-height: unset !important; }
     .hero-slack-panel {
       position: relative !important;
       top: auto !important;
@@ -76,7 +77,6 @@
     }
     .hero-section { height: 940px !important; padding-bottom: 0 !important; overflow: hidden !important; }
     .hero-h1 { margin-top: 16px !important; }
-    .hero-slack-outer { min-height: unset !important; }
   }
 
   /* In-view-on-scroll polish */

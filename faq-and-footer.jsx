@@ -45,7 +45,7 @@ function FAQ() {
           gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 2fr)',
           gap: 64, alignItems: 'start',
         }}>
-          <div style={{ position: 'sticky', top: 100 }}>
+          <div style={{ position: 'sticky', top: 100 }} className="faq-sticky">
             <Overline>FAQ</Overline>
             <h2 style={{ ...H2, marginTop: 8 }}>
               The real questions buyers ask.
